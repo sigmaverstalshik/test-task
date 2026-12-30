@@ -1,11 +1,6 @@
 # Wallet
 
-Run `make up` or `docker compose up`. Both start PostgreSQL and two NestJS replicas behind nginx.
-Open [GraphQL](http://localhost:3000/graphql) or set `WALLET_PORT` to change the port.
-
-Use `make up background=yes` to run in the background, `make logs` to follow both replicas and `make down` to stop them. The database is preserved.
-
-Run the tests with `npm ci` and `npm test` on Node.js 24.
+Run `make up` or `docker compose up`. 
 
 ## Account balances
 
